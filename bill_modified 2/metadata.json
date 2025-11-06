@@ -1,0 +1,5 @@
+{
+  "name": "WhatsInTheBill.AI - Bill Summaries",
+  "description": "An AI-powered web application that provides clear, accurate, and non-partisan summaries of official US government bills to inform users instead of confusing them.",
+  "requestFramePermissions": []
+}
